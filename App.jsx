@@ -78,4 +78,4 @@ return <><h1>{v?.name}</h1><h2>Stock</h2>{k.map(x=><div className="card" key={x.
 
 export default function App(){const [p,a,c]=useHash();const t=p||'kits'
 const page=t==='kit'?<Kit id={a}/>:t==='book'?<Book id={a} pal={+c||0}/>:t==='bookings'?<Mine/>:t==='impact'?<Impact/>:t==='vendor'?<Vendor/>:<Kits/>
-return <><main key={t+a}>{page}</main><nav>{[['','Kits'],['bookings','Bookings'],['impact','Impact'],['vendor','Vendor']].map(([h,l])=><a key={l} href={'#/'+h} className={(t==='kit'||t==='book'||t==='kits'?'':t)===h?'on':''}>{l}</a>)}</nav></></>}
+return <><main key={t+a}>{page}</main><nav>{[['','Kits'],['bookings','Bookings'],['impact','Impact'],['vendor','Vendor']].map(([h,l])=><a key={l} href={'#/'+h} className={(t==='kit'||t==='book'||t==='kits'?'':t)===h?'on':''}>{l}</a>)</nav></>}
